@@ -15,10 +15,10 @@ Originally from Tegucigalpa, Honduras 🇭🇳 | Bilingual: English / Spanish
 `Python` `JavaScript` `TypeScript` `C#` `HTML5` `SQL` `PHP` `Ren'Py` `Ruby on Rails` `Ruby`
 
 **Frameworks & Runtimes**  
-`Node.js` `Express.js` `React.js` `Vite` `Laravel`
+`Node.js` `Express.js` `React(TS and JS)` `Vite` `Laravel` `.NET SDK 10` `ASP.NET Core`
 
 **Databases**  
-`PostgreSQL` `MySQL`
+`PostgreSQL` `MySQL` `SQLite`
 
 **Tools & DevOps**  
 `Git` `GitHub` `Docker` `NPM` `PNPM` `Slack`
