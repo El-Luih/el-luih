@@ -12,16 +12,16 @@ Originally from Tegucigalpa, Honduras 🇭🇳 | Bilingual: English / Spanish
 ## 🛠️ Skills & Technologies
 
 **Languages**  
-`Python` `JavaScript` `TypeScript` `C#` `HTML5` `SQL` `PHP` `Ren'Py` `Ruby on Rails` `Ruby`
+`Python` `JavaScript` `TypeScript` `C#` `GDScript` `HTML5` `SQL` `PHP` `Ren'Py` `Ruby on Rails` `Ruby`
 
 **Frameworks & Runtimes**  
-`Node.js` `Express.js` `React(TS and JS)` `Vite` `Laravel` `.NET SDK 10` `ASP.NET Core`
+`Node.js` `Express.js` `React(TS and JS)` `Vite` `Laravel` `.NET SDK 10` `ASP.NET Core` `Godot`
 
 **Databases**  
-`PostgreSQL` `MySQL` `SQLite`
+`PostgreSQL` `MySQL` `SQLite` `Google Cloud Firestore`
 
 **Tools & DevOps**  
-`Git` `GitHub` `Docker` `NPM` `PNPM` `Slack`
+`Git` `GitHub` `Docker` `NPM` `PNPM` `Slack` `Firebase Admin SDK`
 
 **Deployment & Hosting**  
 `Netlify` `Railway` `Render` `Wix` `Wix Toolset`
@@ -33,11 +33,33 @@ Originally from Tegucigalpa, Honduras 🇭🇳 | Bilingual: English / Spanish
 `Software Testing` `SquashTM` `Agile Methodologies`
 
 **Other**  
-`SEO Optimization` `Responsive Design` `Full-Stack Development` `Agile SDLC` `Technical Writing & Editing`
+`SEO Optimization` `Responsive Design` `Full-Stack Development` `Agile SDLC` `Technical Writing & Editing` `Game Development`
 
 ---
 
 ## 🚀 Featured Projects
+
+### 🌐 ASP.NET Core REST API + React/TypeScript App
+<!-- Add the repository link to this heading once it is available -->
+A simple full-stack app pairing a REST API web service built with ASP.NET Core Web API with a React + TypeScript frontend client. The service follows an MVC approach, using C# classes for controllers, models, and middleware, and includes CORS configuration for client access, database connections, DTOs, and migration files.
+
+**Tech stack:** `C#` `ASP.NET Core` `React` `TypeScript`
+
+---
+
+### 📚 [Course & Assignment Tracker (Python + Google Firestore)](https://github.com/El-Luih/Python---Google-Firestore-DB---Luis-Maradiaga)
+A command-line app where each user creates an account and manages their own courses and assignments, all stored in Google Cloud Firestore through the Firebase Admin SDK. Built to practice designing data around the queries an app needs and keeping database code, business logic, and user interface separate. Includes salted PBKDF2 password hashing, with Firestore used for everything, including authentication.
+
+**Tech stack:** `Python` `Google Cloud Firestore` `Firebase Admin SDK`
+
+---
+
+### 🎮 [Totally Generic Retro Platformer (Godot)](https://github.com/El-Luih/Godot---Platformer-Game)
+A complete 2D timed arcade platformer where every session lasts 74 seconds. Health drains constantly, so players must collect gems on three tiers of floating platforms while coming down to the floor to defeat patrolling frog enemies and recover health. Includes a saved best score, a custom sprite-tinting shader, and a standalone Windows build.
+
+**Tech stack:** `GDScript` `Godot 4`
+
+---
 
 ### 🔧 [Concesionary E-commerce Mockup](https://vehicles-e-commerce-mockup-main.onrender.com)
 A backend-driven web application mock-up of a real e-commerce app sold as a freelancer, built with a full MVC architecture. Features server-side rendering with EJS, RESTful routing with Express.js, and a PostgreSQL database for persistent data storage.
@@ -71,7 +93,7 @@ A fun e-commerce-style website where users can symbolically "claim" a star as a 
 
 ## 💼 Experience
 
-**Software Engineeer** - SpiritElf *(2026–present)*  
+**Software Engineer** - SpiritElf *(2026–present)*  
 • Full-stack development using Python, JavaScript, and Wix for client-facing web applications
 • Programmed 10+ interactive games using Ren'Py, a Python-based visual novel and game engine, embedded directly into
 Wix websites for end-user deployment
