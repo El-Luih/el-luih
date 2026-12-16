@@ -24,22 +24,22 @@ I am a Software Development undergraduate at Brigham Young University–Idaho (e
 
 ### [Backend Web Services & REST APIs](https://github.com/El-Luih/cse-341)
 
-**Stack**: Node.js, Express.js, MongoDB, Mongoose, Swagger, Vitest, Supertest
+**Stack**: Node.js, Express.js, MongoDB, Mongoose, Swagger, Vitest, Supertest  
 Academic coursework and team project building RESTful endpoints with request validation, pagination, session authentication, OpenAPI documentation, and automated integration tests using in-memory MongoDB instances.
 
 ### [Course & Assignment Tracker CLI](https://github.com/El-Luih/Python---Google-Firestore-DB---Luis-Maradiaga)
 
-**Stack**: Python, Google Cloud Firestore, Firebase Admin SDK
+**Stack**: Python, Google Cloud Firestore, Firebase Admin SDK  
 Academic project featuring a command-line interface backed by three query-oriented Firestore collections, salted PBKDF2 password hashing, per-user data isolation, and clean separation between validation and persistence layers.
 
 ### [Data Structures & ASP.NET Core Web API](https://github.com/El-Luih/ASP.NET---React-WebApp)
 
-**Stack**: C# (.NET), ASP.NET Core, Entity Framework Core, SQL Server, React, TypeScript
+**Stack**: C# (.NET), ASP.NET Core, Entity Framework Core, SQL Server, React, TypeScript  
 Coursework and personal learning repositories implementing core data structures (linked lists, stacks, queues, sets, maps, and binary search trees) with Big-O complexity analysis alongside an ASP.NET Core MVC Web API connected to SQL Server.
 
 ### [2D Timed Arcade Platformer](https://github.com/El-Luih/Godot---Platformer-Game)
 
-**Stack**: Godot 4, GDScript
+**Stack**: Godot 4, GDScript  
 Personal 2D game development project implementing custom character physics, signal-based component decoupling, autoload state management, JSON high-score persistence, and a custom sprite-tinting shader.
 
 
