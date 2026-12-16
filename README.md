@@ -48,7 +48,7 @@ Personal 2D game development project implementing custom character physics, sign
 
 
 
-##Education & Leadership
+## Education & Leadership
 
 • B.S. in Software Development — Brigham Young University–Idaho (Expected Fall 2027 | GPA: 3.95)
 • Web & Computer Programming Certificate — BYU–Idaho / Ensign College (September 2025)
