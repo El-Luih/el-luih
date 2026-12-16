@@ -8,10 +8,15 @@ I am a Software Development undergraduate at Brigham Young University–Idaho (e
 ## Technical Stack
 
 • **Languages**: C# (.NET SDK 10/11), Python, JavaScript (ES6+), TypeScript, SQL, GDScript, HTML5, CSS3, PHP (Basic)
+
 • **Backend & APIs**: Node.js, Express.js, ASP.NET Core Web API, Entity Framework Core, REST APIs, OpenAPI 3 / Swagger
+
 • **Databases**: PostgreSQL, MongoDB (Mongoose), SQL Server, MySQL, CockroachDB, SQLite, Google Cloud Firestore
+
 • **Testing & Security**: Vitest, Supertest, pytest, Postman, SquashTM, JWT, bcryptjs / PBKDF2, Session Authentication
+
 • **Game Dev & Frontend**: Godot 4, React.js, Vite, EJS, Tailwind CSS, Bootstrap
+
 • **Tools & Deployment**: Git, GitHub, Docker (Basic Containerization), ESLint, Render, Netlify
 
 
